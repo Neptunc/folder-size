@@ -1,0 +1,16 @@
+# 仅保存在本机的临时资料
+.env
+.env.*
+!.env.example
+*.local.*
+*.log
+**/scratch/
+**/.venv/
+**/__pycache__/
+**/node_modules/
+*.py[cod]
+Thumbs.db
+.DS_Store
+/文件夹空间统计.exe
+/tools/folder_size/*.pdb
+/tools/folder_size/*.lib
